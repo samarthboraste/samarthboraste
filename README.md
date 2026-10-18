@@ -9,11 +9,9 @@
   <a href="https://www.linkedin.com/in/samarthb77/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/samarthboraste">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/samarthboraste/walmart-sales-forecasting">
-    <img src="https://img.shields.io/badge/Featured_Project-Walmart_Forecasting-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Walmart Sales Forecasting" />
+ 
+  <a href="https://github.com/samarthboraste/flight-fare-estimator">
+    <img src="https://img.shields.io/badge/Featured_Project-Flight_Fare_Estimator-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Flight Fare Estimator" />
   </a>
 </div>
 
@@ -32,8 +30,6 @@ Python developer | ML learner | Problem solver
 
 ## `>_` Tech Stack
 
-<h2 align="left">Tech Stack</h2>
-
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -45,14 +41,15 @@ Python developer | ML learner | Problem solver
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
+
 ## `>_` Featured Projects
 
 <table>
   <tr>
     <td width="50%">
-      <h3>Walmart Sales Forecasting</h3>
-      <p>Time-series analysis of weekly retail sales, seasonal patterns, and forecasting model evaluation.</p>
-      <a href="https://github.com/samarthboraste/walmart-sales-forecasting">View Repository →</a>
+      <h3>Flight Fare Estimator</h3>
+      <p>A flight fare prediction project focused on estimating ticket prices using data analysis and machine learning.</p>
+      <a href="https://github.com/samarthboraste/flight-fare-estimator">View Repository →</a>
     </td>
     <td width="50%">
       <h3>Customer Churn Prediction</h3>
@@ -72,8 +69,8 @@ Python developer | ML learner | Problem solver
 ## `>_` GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samarthboraste&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthboraste&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=samarthboraste&theme=dark&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" height="150" alt="GitHub Contribution Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthboraste&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E&card_width=320" height="150" alt="Most Used Languages" />
 </div>
 
 ---
