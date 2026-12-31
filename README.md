@@ -1,80 +1,113 @@
-<div align="center">
-  <img src="assets/dev-banner.png" width="100%" alt="Samarth Boraste — Developer Banner" />
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172554,100:0E7490&height=190&section=header&text=Samarth%20Boraste&fontSize=56&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Python&descSize=17&descColor=BAE6FD&descAlignY=60" width="100%" alt="Samarth Boraste profile header" />
 
-  <h1>Samarth Boraste</h1>
-  <p><code>Information Technology</code> · <code>Python</code> · <code>Machine Learning</code></p>
-
-  <p>Building practical software. Exploring intelligent systems. Improving through code.</p>
-
-  <a href="https://www.linkedin.com/in/samarthb77/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
- 
-  <a href="https://github.com/samarthboraste/flight-fare-estimator">
-    <img src="https://img.shields.io/badge/Featured_Project-Flight_Fare_Estimator-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Flight Fare Estimator" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=Building+practical+machine+learning+projects;Exploring+Data+Science+and+AI;Learning+by+experimenting+and+building;Contributing+to+open-source+projects" alt="Typing introduction" />
+</p>
 
 ---
 
-```bash
-samarth@dev:~$ whoami
-Python developer | ML learner | Problem solver
+## 👨‍💻 About Me
+
+```python
+class SamarthBoraste:
+    interests = ["Machine Learning", "Data Science", "AI"]
+    currently_learning = ["Deep Learning", "Generative AI", "MLOps"]
+    focus = "Building practical ML projects and improving model evaluation skills"
 ```
 
-## `>_` Current Focus
+I enjoy working with data, experimenting with machine learning models, understanding their performance, and building applications around them.
 
-- Building machine learning and data analysis projects.
-- Learning model evaluation and deployment.
-- Strengthening DSA, SQL, and software development fundamentals.
+---
 
-## `>_` Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
-## `>_` Featured Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>Flight Fare Estimator</h3>
-      <p>A flight fare prediction project focused on estimating ticket prices using data analysis and machine learning.</p>
-      <a href="https://github.com/samarthboraste/flight-fare-estimator">View Repository →</a>
+    <td width="50%" valign="top">
+      <h3>✈️ Flight Fare Estimator</h3>
+      <p>A machine learning application that estimates flight ticket prices using flight and travel-related features.</p>
+      <a href="https://github.com/samarthboraste/Flight-Fare-Estimator">View Repository →</a>
+      &nbsp;·&nbsp;
+      <a href="https://flight-fare-estimator-samarth.streamlit.app/">Live Demo →</a>
     </td>
-    <td width="50%">
-      <h3>Customer Churn Prediction</h3>
-      <p>Customer churn analysis and prediction using exploratory data analysis and machine learning.</p>
-      <a href="https://github.com/samarthboraste">Explore Projects →</a>
+    <td width="50%" valign="top">
+      <h3>🎬 Netflix Movie Recommender</h3>
+      <p>A movie recommendation application that suggests titles based on user preferences and recommendation logic.</p>
+      <a href="https://github.com/samarthboraste/netflix-movie-recommender">View Repository →</a>
+      &nbsp;·&nbsp;
+      <a href="https://netflix-recommender-samarth.streamlit.app/">Live Demo →</a>
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <h3>Netflix Movie Recommender</h3>
-      <p>A recommendation system using collaborative filtering on the Netflix Prize dataset.</p>
-      <a href="https://github.com/samarthboraste">Explore Projects →</a>
+    <td width="50%" valign="top">
+      <h3>📉 Customer Churn Prediction</h3>
+      <p>A machine learning classification project focused on identifying customers who may be likely to leave a service.</p>
+      <a href="https://github.com/samarthboraste/customer-churn-prediction">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤟 Sign Language Recognition</h3>
+      <p>A computer vision project that uses a convolutional neural network to recognize sign language gestures.</p>
+      <a href="https://github.com/samarthboraste/sign-language-recognition-cnn">View Repository →</a>
     </td>
   </tr>
 </table>
 
-## `>_` GitHub Stats
+---
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=samarthboraste&theme=dark&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" height="150" alt="GitHub Contribution Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthboraste&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E&card_width=320" height="150" alt="Most Used Languages" />
-</div>
+## 🤝 Open Source Contributions
+
+- **NowEDA** — [PR #187](https://github.com/NowDataLab/NowEDA/pull/187) — merged contribution adding Boolean column distribution profiling.
+- **HuMeta** — [PR #201](https://github.com/stemedplus/HuMeta/pull/201) — histogram visualizations for scale scores.
+- **CarVach Tools** — [PR #20](https://github.com/itsjungleee/carvach-tools/pull/20) — EV fleet fault-classification example notebook.
 
 ---
 
-<div align="center">
-  <code>Build. Learn. Improve. Repeat.</code>
-</div>
+## 🛠️ Tech Stack
+
+**Languages & Data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,mysql&theme=dark" alt="Python, Java, C++, MySQL" />
+</p>
+
+**Machine Learning & Data Science**
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Git, GitHub, Linux, VS Code" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+</p>
+
+---
+
+## 📈 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=samarthboraste&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+  Open to learning, collaborating on meaningful projects, and connecting with people working in machine learning and data science.
+  <br />
+  <a href="https://www.linkedin.com/in/samarthb77/">Connect on LinkedIn</a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,50:172554,100:0B1020&height=120&section=footer" width="100%" alt="Footer" />
